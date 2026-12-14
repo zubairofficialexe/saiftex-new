@@ -128,19 +128,19 @@ h1 em, h2 em { color: var(--wine); font-style: normal; }
 
 /* Cotton Fabric */
 .fabric-photo-cotton {
-    background-image: url("images/cotton.png");
+    background-image: url("images/cotton.webp");
     background-position: center;
 }
 
 /* Polyester Fabric */
 .fabric-photo-poly {
-    background-image: url("images/Polyster.png");
+    background-image: url("images/Polyster.webp");
     background-position: center;
 }
 
 /* PC Fabric */
 .fabric-photo-pc {
-    background-image: url("../css/images/polycotton.png");
+    background-image: url("../css/images/polycotton.webp");
     background-position: center;
 }
 
