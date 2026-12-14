@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
 
 :root {
   --paper: #f7f3ee;
@@ -70,7 +70,7 @@ h1 em, h2 em { color: var(--wine); font-style: normal; }
             rgba(62, 24, 32, 0.25),
             rgba(62, 24, 32, 0.65)
         ),
-        url("images/saiflogo.PNG");
+        url("images/saiflogo.webp");
 
     background-size: cover;
     background-position: center;
@@ -243,7 +243,7 @@ h1 em, h2 em { color: var(--wine); font-style: normal; }
             rgba(62, 24, 32, 0.30),
             rgba(62, 24, 32, 0.65)
         ),
-        url("images/saiflogo.PNG");
+        url("images/saiflogo.webp");
 
     background-size: cover;
     background-position: center;
